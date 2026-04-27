@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.taskflowpro.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_home_to_detail"
+            app:destination="@id/taskDetailFragment">
+            <argument
+                android:name="taskId"
+                app:argType="integer" />
+        </action>
+
+        <action
+            android:id="@+id/action_home_to_addedit"
+            app:destination="@id/addEditFragment">
+            <argument
+                android:name="taskId"
+                app:argType="integer"
+                android:defaultValue="-1" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/taskDetailFragment"
+        android:name="com.example.taskflowpro.ui.taskdetail.TaskDetailFragment"
+        android:label="Task Detail"
+        tools:layout="@layout/fragment_task_detail">
+
+        <argument
+            android:name="taskId"
+            app:argType="integer" />
+
+        <action
+            android:id="@+id/action_detail_to_addedit"
+            app:destination="@id/addEditFragment">
+            <argument
+                android:name="taskId"
+                app:argType="integer" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditFragment"
+        android:name="com.example.taskflowpro.ui.addedit.AddEditFragment"
+        android:label="Add / Edit Task"
+        tools:layout="@layout/fragment_add_edit">
+
+        <argument
+            android:name="taskId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.taskflowpro.ui.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">TaskFlow Pro</string>
+
+    <!-- Tab labels -->
+    <string name="tab_all_tasks">All Tasks</string>
+    <string name="tab_completed">Completed</string>
+    <string name="tab_pending">Pending</string>
+
+    <!-- Navigation drawer items -->
+    <string name="nav_all_tasks">All Tasks</string>
+    <string name="nav_completed_tasks">Completed Tasks</string>
+    <string name="nav_pending_tasks">Pending Tasks</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Bottom navigation labels -->
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_add_task">Add Task</string>
+    <string name="bottom_nav_settings">Settings</string>
+
+    <!-- Button labels -->
+    <string name="btn_save">Save</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- Empty state messages -->
+    <string name="empty_no_tasks">No tasks yet</string>
+    <string name="empty_no_completed">No completed tasks</string>
+    <string name="empty_no_pending">No pending tasks</string>
+
+    <!-- Settings labels -->
+    <string name="settings_dark_mode">Dark Mode</string>
+
+    <!-- Dialog strings -->
+    <string name="dialog_delete_title">Delete Task</string>
+    <string name="dialog_delete_message">Are you sure you want to delete this task?</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Task detail labels -->
+    <string name="label_status">Status:</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_pending">Pending</string>
+
+    <!-- Error messages -->
+    <string name="error_title_empty">Title cannot be empty</string>
+</resources>
